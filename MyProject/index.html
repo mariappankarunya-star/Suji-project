@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Sujith</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#home">Our Forever</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="nav-links">
+      <a href="#story">His Story</a>
+      <a href="#story">She Cares</a>
+      <a href="#gallery">Memories</a>
+      <a href="#story">Our Forever</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="floating-hearts" aria-hidden="true">
+      <span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+      <span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow">A day to celebrate you</p>
+      <h1><span>Happy</span> Birthday Sujith</h1>
+      <div class="date">
+        <span></span>
+        <p>YOUR DATE</p>
+        <span></span>
+      </div>
+      <button class="voice-wish-button" id="playVoiceWish" type="button">Listen to her wish</button>
+    </div>
+    <button class="entry-music-skip" id="skipEntryMusic" type="button" aria-label="Pass or resume the entry song">Pass the song</button>
+  </header>
+
+  <main>
+    <section class="storybook" id="story">
+      <div class="book-password-lock" id="bookPasswordLock">
+        <div class="simple-book-lock">
+          <div class="book-lock-icon" aria-hidden="true">🔒</div>
+          <p class="chapter-label">UNLOCK THE STORY</p>
+          <h2>When is her special birthday?</h2>
+          <form id="bookPasswordForm">
+            <div class="digit-lock" aria-label="Four digit birthday lock">
+              <input class="queen-digit" type="text" inputmode="numeric" maxlength="1" aria-label="First digit" required>
+              <input class="queen-digit" type="text" inputmode="numeric" maxlength="1" aria-label="Second digit" required>
+              <input class="queen-digit" type="text" inputmode="numeric" maxlength="1" aria-label="Third digit" required>
+              <input class="queen-digit" type="text" inputmode="numeric" maxlength="1" aria-label="Fourth digit" required>
+            </div>
+            <button type="submit">OPEN THE BOOK <span>📖</span></button>
+          </form>
+          <p class="queen-error" id="bookPasswordError" role="alert"></p>
+        </div>
+      </div>
+      <div class="book-stage" id="bookStage">
+        <article class="story-page story-page-one active" data-book-page="1" id="before">
+          <div class="story-spine"><span>01</span></div>
+          <div class="story-text">
+            <p class="chapter-label">PAGE ONE</p>
+            <h2>His Story</h2>
+            <p>Once upon a time, there was a boy who had a thousand thoughts in his mind but hardly shared them with anyone.</p>
+            <p>He smiled through difficult days and became strong enough to keep moving forward on his own.</p>
+            <blockquote>His smile was real. His strength was even more real.</blockquote>
+          </div>
+          <figure class="single-page-photo">
+            <img src="images/his-story-original.jpe" alt="Sujith's story">
+          </figure>
+        </article>
+
+        <article class="story-page story-page-two" data-book-page="2" id="changed">
+          <div class="story-spine"><span>02</span></div>
+          <div class="face-memory-layout">
+            <figure class="boy-face">
+              <img src="images/she-cares/boy-face.jpe" alt="Sujith">
+            </figure>
+            <div class="face-center-heart">♥</div>
+            <figure class="girl-face">
+              <img src="images/she-cares/girl-face.jpe" alt="Queen">
+            </figure>
+          </div>
+          <div class="story-text">
+            <p class="chapter-label">PAGE TWO</p>
+            <h2>She Cares</h2>
+            <p>She became his favourite notification, his safest place and the person who made ordinary days feel special.</p>
+            <blockquote>Even her smallest care became his biggest happiness.</blockquote>
+          </div>
+        </article>
+
+        <article class="story-page story-page-three" data-book-page="3" id="happiness">
+          <div class="story-spine"><span>03</span></div>
+          <div class="story-text forever-copy">
+            <p class="chapter-label">PAGE THREE</p>
+            <h2>Little Moments, Big Memories</h2>
+            <p>They found happiness in silly jokes, random conversations, shared smiles and every small moment spent together.</p>
+            <p>Their story is not about perfection. It is about two people making life feel warm, safe and beautiful.</p>
+          </div>
+          <figure class="forever-photo">
+            <img src="images/lifeline/WhatsApp Image 2026-10-22 at 12.52.42 AM.jpeg" alt="Happy together memories">
+          </figure>
+        </article>
+
+        <article class="story-page story-page-four" data-book-page="4" id="forever">
+          <div class="story-spine"><span>04</span></div>
+          <div class="story-text forever-copy">
+            <p class="chapter-label">PAGE FOUR</p>
+            <h2>Our Beautiful Forever</h2>
+            <p>May every dream come true, every smile stay, and every day bring a new reason to be happy.</p>
+            <h3>THE BEST IS YET TO COME. ❤️</h3>
+            <p class="birthday-signoff">Happy Birthday to the boy who deserves all the happiness this world can give.</p>
+          </div>
+          <figure class="forever-photo">
+            <img src="images/lifeline/WhatsApp Image 2026-11-29 at 3.12.30 PM.jpeg" alt="Beautiful future together">
+          </figure>
+        </article>
+      </div>
+
+      <nav class="book-navigation" aria-label="Story book pages">
+        <button type="button" id="previousStoryPage" aria-label="Previous page">←</button>
+        <div class="book-page-dots" aria-label="Page number">
+          <span class="active">1</span><span>2</span><span>3</span><span>4</span>
+        </div>
+        <button type="button" id="nextStoryPage" aria-label="Next page">→</button>
+      </nav>
+    </section>
+
+    <section class="section brother-memory" id="brother-letter" aria-labelledby="brotherLetterTitle">
+      <div class="brother-memory-layout">
+        <figure class="brother-memory-photo">
+          <img src="images/annaaaa/WhatsApp Image 2026-11-29 at 2.13.56 PM (1).jpeg" alt="Sujith standing with his older brother Vishnu">
+          <figcaption>Childhood to today, always side by side.</figcaption>
+        </figure>
+        <article class="brother-memory-letter">
+          <p class="section-kicker">A LETTER FROM YOUR ANNA</p>
+          <h2 id="brotherLetterTitle">My Brother, My Biggest Support</h2>
+          <p class="brother-letter-greeting">Dear Sujith,</p>
+          <p>From our childhood days to today, I have always been by your side. Through every smile, every challenge and every new chapter, I will be here to support you. Whatever life brings, you can count on me to do everything I can for you. You never have to face anything alone — your anna will always be your biggest support.</p>
+          <p>On your birthday, I want you to know how proud I am of you. Keep chasing your dreams, enjoy every moment and never forget how deeply you are loved.</p>
+          <p>Happy Birthday, thambi. I will always stand beside you.</p>
+          <p class="brother-letter-signoff">With all my love,<br><strong>Vishnu</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <p class="section-kicker">A PERSONAL MEMORY MUSEUM</p>
+      <h2>Walk Through Our Memories</h2>
+      <p class="intro-text">Choose a room to explore its photos and captions with a matching soundtrack.</p>
+      <div class="museum-rooms" id="museumRooms" aria-label="Museum rooms"></div>
+      <section class="museum-room-view" id="museumRoom" aria-labelledby="roomTitle" aria-modal="true" role="dialog" hidden>
+        <header class="museum-room-topbar">
+          <button class="museum-back" id="backToMuseum" type="button">← Museum lobby</button>
+          <div class="museum-room-heading">
+            <p class="section-kicker" id="roomLabel"></p>
+            <h3 id="roomTitle"></h3>
+            <p id="roomDescription"></p>
+          </div>
+          <p class="gallery-count" id="galleryCount" aria-live="polite"></p>
+        </header>
+        <div class="museum-exhibit">
+          <button class="museum-photo-nav" id="previousMuseumPhoto" type="button" aria-label="Previous photo">←</button>
+          <figure class="museum-exhibit-figure">
+            <div class="museum-photo-frame">
+              <img id="roomPhoto" alt="">
+            </div>
+            <figcaption>
+              <span id="roomPhotoCaption"></span>
+            </figcaption>
+          </figure>
+          <button class="museum-photo-nav" id="nextMuseumPhoto" type="button" aria-label="Next photo">→</button>
+        </div>
+        <audio id="roomMusic" class="sr-only" preload="none"></audio>
+        <p id="roomMusicStatus" class="sr-only" aria-live="assertive"></p>
+      </section>
+    </section>
+
+    <section class="section age-mosaic-section" aria-labelledby="ageMosaicTitle">
+      <div class="age-mosaic-content">
+        <p class="section-kicker">ONE LIFE. SO MANY MEMORIES.</p>
+        <h2 id="ageMosaicTitle">Sujith Turns 20</h2>
+        <p class="age-mosaic-intro">Every memory from the rooms, brought together to celebrate twenty wonderful years.</p>
+        <div class="age-mosaic-frame">
+          <div class="age-photo-mosaic" id="agePhotoMosaic" role="img" aria-label="All memory-room photos arranged in the shape of the number 20"></div>
+        </div>
+        <p class="age-mosaic-count" id="ageMosaicCount"></p>
+        <p class="age-mosaic-message">20 years filled with memories that can never be replaced.</p>
+      </div>
+    </section>
+
+    <section class="section video-section special-movie" aria-labelledby="specialMovieTitle">
+      <p class="section-kicker">ALL OUR VIDEO MEMORIES</p>
+      <h2 id="specialMovieTitle">Our Special Movie</h2>
+      <p class="special-movie-intro">Every little video, brought together into one story.</p>
+      <div class="special-movie-gate" id="specialMovieGate">
+        <p class="movie-gate-heading">Answer these little questions to unlock our movie.</p>
+        <form class="movie-quiz" id="specialMovieQuiz">
+          <div class="movie-question">
+            <label for="movieAnswerOne">Who was the first woman you met in this world?</label>
+            <input id="movieAnswerOne" type="text" placeholder="— — — —" autocomplete="off" spellcheck="false" required>
+            <p class="movie-quiz-hint" aria-live="polite"></p>
+          </div>
+          <div class="movie-question">
+            <label for="movieAnswerTwo">Who is your backbone?</label>
+            <input id="movieAnswerTwo" type="text" placeholder="— — — —" autocomplete="off" spellcheck="false" required>
+            <p class="movie-quiz-hint" aria-live="polite"></p>
+          </div>
+          <div class="movie-question">
+            <label for="movieAnswerThree">Who is the woman you love most?</label>
+            <input id="movieAnswerThree" type="text" placeholder="— — — — — — — —" autocomplete="off" spellcheck="false" required>
+            <p class="movie-quiz-hint" aria-live="polite"></p>
+          </div>
+          <button type="submit">Unlock the movie</button>
+          <p id="specialMovieQuizError" class="special-movie-status" role="alert"></p>
+        </form>
+      </div>
+
+      <div id="specialMovieExperience" hidden>
+        <div class="video-wrap">
+          <video id="specialMoviePlayer" controls playsinline preload="metadata" aria-label="Our special movie"></video>
+        </div>
+        <div class="special-movie-controls">
+          <p id="specialMovieCounter" aria-live="polite">Memory 1 of 6</p>
+          <button id="specialMovieFullscreen" type="button">Full screen</button>
+        </div>
+        <p id="specialMovieStatus" class="special-movie-status" aria-live="polite">Press play to watch all six videos as one movie.</p>
+      </div>
+
+      <div class="special-movie-ending" id="specialMovieEnding" hidden>
+        <p class="section-kicker">A LITTLE WISH FOR YOU</p>
+        <h2>Happyyyyyyy Birthday, Sujithhhhhhh!</h2>
+        <p>You deserve every special thing this world has to offer. Enjoy life without worrying about anything, and may we both always stay happy together.</p>
+        <button id="replaySpecialMovie" type="button">Watch our movie again</button>
+      </div>
+    </section>
+
+    <section class="section forever-letter-section" aria-labelledby="foreverLetterTitle">
+      <div class="forever-letter-heading">
+        <p class="section-kicker">AFTER OUR SPECIAL MOVIE</p>
+        <h2 id="foreverLetterTitle">A Letter From Your Forever</h2>
+        <p class="forever-letter-intro">For my best friend, my favourite person, and the one I still choose.</p>
+        <button class="forever-letter-toggle" id="openForeverLetter" type="button" aria-controls="foreverLetterPaper" aria-expanded="false">
+          <span class="forever-letter-seal" aria-hidden="true">♥</span>
+          <span id="foreverLetterButtonLabel">Open your letter</span>
+        </button>
+        <p class="forever-letter-music-status" id="foreverLetterMusicStatus" aria-live="polite"></p>
+      </div>
+      <article class="forever-letter-paper" id="foreverLetterPaper" aria-label="A letter from your forever" hidden>
+        <div class="forever-letter-body">
+          <p class="forever-letter-salutation">Hey en thangame,</p>
+          <p>Namma relationship pathi yosikkumbodhu, enakku mudhalil nyabagam varradhu namma friendship dhaan. Kittathatta 16-17 varushama namma life-la evlo maatrangal vandhaalum, namma rendu perum share panna andha comfort-um familiarity-um enakku romba precious. Indha years-kulla serndha memories, sirippu, sandaigal, purinjikitta moments ellam namakku mattum dhaan theriyum.</p>
+          <p>Namma first meet pannumbodhu, oru naal orutharukku oruthar ivlo important aaguvom nu therinjirukkaadhu. Appo nee en friend - en kooda pesura, ennai tease panra, sila neram sanda podra, aana eppovume enna sirikka vaikkira oruthan. Ippo thirumbi paatha, andha ordinary-aana chinna moments dhaan en life-la romba special memories-a irukku.</p>
+          <p>Namma friendship love-a maariyadhu oru sudden moment illa. Konjam konjama, namma pesura neram, care, purinjikira vidhama, enna naan-a irukka vidra comfort - idhellam serndhu, nee enakku evlo mukkiyam nu puriya vechadhu. Innaikku nee en lover; aana enakku romba pidichadhu, nee innum en best friend-um dhaan.</p>
+          <p>Unkitta enna venaalum pesa mudiyum. Naan happy-a irundhaalum, upset-a irundhaalum, kovama irundhaalum, nee enna purinjikka try panradhu enakku romba mukkiyam. Un kooda irukkumbodhu perfect-a nadikka vendiyadhu illa; naan naan-a irundhaal podhum. Andha nambikkaiyum ease-um dhaan namma relationship-ai enakku veedu maadhiri feel panna vaikkudhu.</p>
+          <p>Namma bond eppovume perfect-a irundhadhu illa. Misunderstandings, sandaigal, sila neram pesama irundha moments-um irundhirukkum. Aana ovvoru muraiyum thirumbi pesi, oruthara oruthar purinjikka try panni, onna munnaadi pona anubavam dhaan namma bond evlo strong nu enakku kaattudhu. Ellame easy-a irukkumbodhu mattum illa, konjam kashtama irukkumbodhum oruthara oruthar madhichu, ketu, choose panradhu dhaan enakku love.</p>
+          <p>Naan perfect partner-a iruppen nu solla maatten. Aana unmaiya pesuven, un feelings-a madhichu nadappen, un santhoshathai manasara celebrate pannuven. Unakku kashtamana naal vandha, un pakkathula irukka ennaala mudinja ellam seiven. Un dreams unnudaiyadhu; adhai nee achieve panna naan unakku nambikkaiyaana support-a irukkanum nu aasai paduren.</p>
+          <p>Palaya memories pathi innum pala varushangal kazhichu pesi sirikkanum. Pudhu idangal, chinna celebrations, normal days, unexpected adventures - indha simple moments-la innum neraya memories create pannanum. Edhu maarinaalum, namma friendship-la irundha openness, comfort, trust mattum namma rendu perukkum thodarnthu irukkanum.</p>
+          <p class="forever-letter-english"><strong>One thing I want you to know:</strong><br>I didn't just fall in love with you. I fell in love with the person who has been part of my life for almost seventeen years - my closest friend, the one who knows my little world, and the person I still want beside me for everything ahead.</p>
+          <p>Enakku un kooda innum neraya sirippu, neraya pesura neram, sila silly sandaigal, marubadiyum samadhanam, pudhu memories - idhellam venum. Namma story palaya memories-la mattum nikkama, ovvoru naalum chinna chinna moments-la azhaga continue aaganum.</p>
+          <p class="forever-letter-vow">16-17 years of friendship.<br>And a lifetime of love to go.</p>
+          <p class="forever-letter-signoff">I love you - my best friend, my favourite person, and my forever.<br><br>Always yours,</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="final-surprise-section" aria-labelledby="finalBirthdayTitle">
+      <div class="final-birthday-wish">
+        <p class="section-kicker">ONE LAST WISH</p>
+        <h2 id="finalBirthdayTitle">Happy Birthday, Sujitheyyyyyy!</h2>
+        <p class="final-birthday-signoff">By your wife,<br><strong>Mrs. Sujith Kumar</strong></p>
+      </div>
+
+      <article class="marriage-application" aria-labelledby="marriageApplicationTitle">
+        <header class="marriage-application-header">
+          <p class="section-kicker">A PROMISE FOR OUR FUTURE</p>
+          <h3 id="marriageApplicationTitle">Marriage Certificate</h3>
+          <p>A keepsake for a lifetime together</p>
+        </header>
+        <p class="marriage-certificate-intro">This celebrates the promise between</p>
+        <div class="marriage-certificate-parties">
+          <div class="marriage-certificate-party">
+            <p class="marriage-certificate-signature">Caroline.M</p>
+            <span class="marriage-certificate-rule" aria-hidden="true"></span>
+            <span class="marriage-certificate-role">Bride</span>
+          </div>
+          <span class="marriage-certificate-and">and</span>
+          <div class="marriage-certificate-party">
+            <p class="marriage-certificate-signature">Sujith Kumar.T</p>
+            <span class="marriage-certificate-rule" aria-hidden="true"></span>
+            <span class="marriage-certificate-role">Groom</span>
+          </div>
+        </div>
+        <p class="marriage-certificate-date"><span>Marriage date</span>To be decided together</p>
+        <p class="marriage-certificate-declaration">A future built on friendship, respect, care, and a lifetime of love.</p>
+        <p class="marriage-application-note">A birthday keepsake, made with love - not an official legal document.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with <span>♥</span> for our special day</p>
+  </footer>
+
+  <audio id="entryMusic" class="sr-only" preload="auto"></audio>
+  <audio id="voiceWishAudio" class="sr-only" preload="auto"></audio>
+  <audio id="foreverLetterMusic" class="sr-only" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
